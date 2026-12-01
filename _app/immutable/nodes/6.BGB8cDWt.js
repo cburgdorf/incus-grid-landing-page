@@ -1,4 +1,4 @@
-import{s as L,n as $}from"../chunks/DTVydgbd.js";import{S as k,i as I,k as M,l as H,m as y,n as A,o as E,p as N,d as a,a as i,c as u,u as f,g as v,h,j as x}from"../chunks/CX3ibSKY.js";import{L as S}from"../chunks/ZMhy0oO8.js";function O(_){let t,r=`<h2 class="text-2xl font-semibold text-ink mb-4">Information according to Portuguese Law</h2> <p><strong>IncusGrid</strong><br/>
+import{s as L,n as $}from"../chunks/B93Z0Jbg.js";import{S as k,i as I,k as M,l as H,m as y,n as A,o as E,p as N,d as a,a as i,c as u,u as f,g as v,h,j as x}from"../chunks/CFW2KoEG.js";import{L as S}from"../chunks/BBYDFVYC.js";function O(_){let t,r=`<h2 class="text-2xl font-semibold text-ink mb-4">Information according to Portuguese Law</h2> <p><strong>IncusGrid</strong><br/>
 			Christoph Burgdorf<br/>
 			Rua Almirante Cândido dos Reis 224<br/>
 			8800-318 Tavira<br/>

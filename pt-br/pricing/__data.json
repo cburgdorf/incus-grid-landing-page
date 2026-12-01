@@ -1,1 +1,1 @@
-{"type":"data","nodes":[null,{"type":"data","data":[{"lang":1,"catalog":2},"pt-BR",{"EUR":3,"USD":7},{"monthly":4,"yearly":5,"lifetime":6},3.5,35,79,{"monthly":8,"yearly":9,"lifetime":10},4,40,89],"uses":{"url":1}}]}
+{"type":"data","nodes":[null,{"type":"data","data":[{"lang":1,"catalog":2,"regular":11},"pt-BR",{"EUR":3,"USD":7},{"monthly":4,"yearly":5,"lifetime":6},4.29,39,119,{"monthly":8,"yearly":9,"lifetime":10},4.89,45,139,{"EUR":12,"USD":16},{"monthly":13,"yearly":14,"lifetime":15},5.39,49,149,{"monthly":17,"yearly":18,"lifetime":19},6.19,59,175],"uses":{"url":1}}]}
